@@ -43,6 +43,25 @@ export default async function RootLayout({
           </div>
         </nav>
         <main className="container">{children}</main>
+        <footer className="site-footer">
+          <div className="footer-inner">
+            <div>
+              <div className="footer-brand">AURELIA LIVE PRODUCTIONS</div>
+              <p className="footer-sub">
+                Flagship Summits, Concerts &amp; Corporate Exhibitions &bull; Bengaluru, India
+              </p>
+            </div>
+            <div className="footer-links">
+              <Link href="/events">Upcoming Events</Link>
+              <Link href="/login">Delegate &amp; Organizer Sign In</Link>
+              <Link href="/admin/events">Organizer Console</Link>
+            </div>
+          </div>
+          <div className="footer-bottom">
+            <span>&copy; 2026 Aurelia Live Productions. All rights reserved.</span>
+            <span>Bengaluru, India</span>
+          </div>
+        </footer>
       </body>
     </html>
   );

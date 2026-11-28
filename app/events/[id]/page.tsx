@@ -41,7 +41,8 @@ export default async function EventDetailPage({
     : undefined;
 
   const price = Number(event.ticket_price);
-  const soldOut = participantsRes.rows.length >= event.capacity;
+  const isPastEvent = new Date(event.event_date) < new Date(new Date().toDateString());
+  const soldOut = participantsRes.rows.length >= event.capacity || isPastEvent;
 
   return (
     <div>
